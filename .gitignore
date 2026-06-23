@@ -1,0 +1,4 @@
+*.pkl
+backend/models/
+__pycache__/
+venv/
